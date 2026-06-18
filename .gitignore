@@ -1,0 +1,11 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 검증용(배포물 아님) — 혹시 복사될 경우 대비
+tests.js
+PLAN.md
+SPEC.md
